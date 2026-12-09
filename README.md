@@ -1,5 +1,5 @@
 <h1> Hey! Nice to see you.</h1>
-<p>Welcome to my page!<br/>I'm <b>Ezzat Ahmed Ezzat</b> (عزت أحمد عزت), a <b>Web Developer</b> and the <b>Founder of <a href="https://github.com/VANTRA_ORG">Vantra Systems</a></b>. I build anything that lives on the web, from websites and web apps to business systems and automation.</p>
+<p>Welcome to my page!<br/>I'm <b>Ezzat Ahmed Ezzat</b> (عزت أحمد عزت), a <b>Web Developer</b> and the <b>Founder of <a href="https://github.com/Vantra-System">Vantra Systems</a></b>. I build anything that lives on the web, from websites and web apps to business systems and automation.</p>
 <h3> What I do</h3>
 <ul>
 <li> Web development of every kind: websites, web apps, dashboards, APIs and integrations</li>
@@ -33,17 +33,18 @@
 <img alt="Composer" src="https://img.shields.io/badge/-Composer-885630?style=flat-square&logo=composer&logoColor=white" />
 </p>
 <h3> Vantra Systems</h3>
-<p>Vantra Systems is a software development company building web solutions, CRM and ERP systems, and custom business software.</p>
+<p>Vantra Systems is a software development company building web solutions. We build any software: web, mobile & desktop apps, AI automation, CRM, ERP, and SaaS.</p>
 <p>
-<a href="https://VANTRA_WEBSITE" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-Vantra_Systems-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://VANTRA_LINKEDIN" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-Vantra-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://VANTRA_FACEBOOK" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-Vantra-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://VANTRA_INSTAGRAM" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://vantrasystems.kesug.com/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-Vantra_Systems-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/company/vantra-systems/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-Vantra-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.facebook.com/profile.php?id=61592567851644&locale=ar_AR" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-Vantra-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.instagram.com/vantrasystems/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@vantrasystems_" target="_blank"><img alt="Tiktok" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 <h3> GitHub stats</h3>
 <p>
-<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=EzzatCodes&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
+<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EzzatCodes&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
 </p>
 <h3> Featured projects</h3>
 <table>
