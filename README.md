@@ -17,7 +17,7 @@
 <li> <b>Open source mindset</b>: I'm happy to learn from it and contribute to it</li>
 <li> <b>Versatile</b>: I like seeing the full picture instead of one narrow slice</li>
 </ul>
-<h3>Things I code with</h3>
+<h3> Things I code with</h3>
 <p>
 <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
 <img alt="Laravel" src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
@@ -33,43 +33,23 @@
 <img alt="Composer" src="https://img.shields.io/badge/-Composer-885630?style=flat-square&logo=composer&logoColor=white" />
 </p>
 <h3> Vantra Systems</h3>
-<p>Vantra Systems is a software development company building web solutions. We build any software: web, mobile & desktop apps, AI automation, CRM, ERP, and SaaS.</p>
+<p>Vantra Systems is a software development company. We build any software: web, mobile and desktop apps, AI automation, CRM, ERP and SaaS.</p>
 <p>
 <a href="https://vantrasystems.kesug.com/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-Vantra_Systems-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/company/vantra-systems/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-Vantra-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.facebook.com/profile.php?id=61592567851644&locale=ar_AR" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-Vantra-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://github.com/Vantra-System" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Vantra--System-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/company/135664138" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-Vantra-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.facebook.com/profile.php?id=61592567851644" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-Vantra-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 <a href="https://www.instagram.com/vantrasystems/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.tiktok.com/@vantrasystems_" target="_blank"><img alt="Tiktok" src="https://img.shields.io/badge/tiktok-Vantra-E4405F?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@vantrasystems_" target="_blank"><img alt="TikTok" src="https://img.shields.io/badge/tiktok-Vantra-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 <h3> GitHub stats</h3>
 <p>
 <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=EzzatCodes&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
 <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EzzatCodes&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
 </p>
-<h3> Featured projects</h3>
-<table>
-<thead align="center">
-<tr>
-<td><b> Project</b></td>
-<td><b> Stars</b></td>
-<td><b> Forks</b></td>
-<td><b> Issues</b></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://github.com/YOUR_USERNAME/PROJECT_NAME"><b>Project name</b></a></td>
-<td><img alt="Stars" src="https://img.shields.io/github/stars/YOUR_USERNAME/PROJECT_NAME?style=flat-square&labelColor=343b41"/></td>
-<td><img alt="Forks" src="https://img.shields.io/github/forks/YOUR_USERNAME/PROJECT_NAME?style=flat-square&labelColor=343b41"/></td>
-<td><img alt="Issues" src="https://img.shields.io/github/issues/YOUR_USERNAME/PROJECT_NAME?style=flat-square&labelColor=343b41"/></td>
-</tr>
-</tbody>
-</table>
-<h3>Where to find me</h3>
+<h3> Where to find me</h3>
 <p>
-<a href="https://github.com/YOUR_USERNAME" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://YOUR_FACEBOOK" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="mailto:YOUR_EMAIL" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/EzzatCodes" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ezzat-ahmed-a72053361" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 <p align="center"> Always learning, always building.</p>
