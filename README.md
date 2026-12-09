@@ -39,7 +39,7 @@
 <a href="https://www.linkedin.com/company/vantra-systems/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-Vantra-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.facebook.com/profile.php?id=61592567851644&locale=ar_AR" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/facebook-Vantra-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 <a href="https://www.instagram.com/vantrasystems/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.tiktok.com/@vantrasystems_" target="_blank"><img alt="Tiktok" src="https://img.shields.io/badge/instagram-Vantra-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@vantrasystems_" target="_blank"><img alt="Tiktok" src="https://img.shields.io/badge/tiktok-Vantra-E4405F?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 <h3> GitHub stats</h3>
 <p>
