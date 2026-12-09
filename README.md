@@ -1,7 +1,11 @@
 <h1>👋 Hey! Nice to see you.</h1>
 
-<p>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=EzzatCodes&label=Profile+views&color=0e75b6&style=flat-square" />
+
+<p align="left">
+  <img
+    src="https://komarev.com/ghpvc/?username=EzzatCodes&label=PROFILE+VIEWS&color=orange&style=for-the-badge"
+    alt="Profile Views"
+  />
 </p>
 
 <p>Welcome to my page!<br/>I'm <b>Ezzat Ahmed Ezzat</b> (عزت أحمد عزت), a <b>Web Developer</b> and the <b>Founder of <a href="https://github.com/Vantra-System">Vantra Systems</a></b>. I build anything that lives on the web, from websites and web apps to business systems and automation.</p>
