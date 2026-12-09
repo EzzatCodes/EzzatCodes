@@ -1,11 +1,7 @@
 <h1>👋 Hey! Nice to see you.</h1>
 
-
-<p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=EzzatCodes&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"
-    alt="Profile Views"
-  />
+<p>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=EzzatCodes&label=Profile+views&color=0e75b6&style=flat-square" />
 </p>
 
 <p>Welcome to my page!<br/>I'm <b>Ezzat Ahmed Ezzat</b> (عزت أحمد عزت), a <b>Web Developer</b> and the <b>Founder of <a href="https://github.com/Vantra-System">Vantra Systems</a></b>. I build anything that lives on the web, from websites and web apps to business systems and automation.</p>
@@ -60,10 +56,6 @@
 <h3>📊 GitHub stats</h3>
 <p>
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=EzzatCodes&theme=tokyonight&hide_border=true" height="150"/>
-</p>
-<p>
-  <img alt="GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=EzzatCodes&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img alt="Top languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=EzzatCodes&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
 </p>
 
 <h3>📫 Where to find me</h3>
